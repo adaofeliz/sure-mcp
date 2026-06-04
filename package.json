@@ -1,7 +1,7 @@
 {
   "name": "@adflz/sure-mcp",
-  "version": "0.2.0",
-  "description": "MCP server for the Sure finance API — CRUD for transactions & tags, read for categories, merchants, accounts.",
+  "version": "0.3.0",
+  "description": "MCP server for the Sure finance API — CRUD for transactions & tags, read for budgets, categories, merchants, and accounts.",
   "type": "module",
   "license": "MIT",
   "author": "Adão Viana Pinto <adaofeliz@users.noreply.github.com>",
