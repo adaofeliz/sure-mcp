@@ -2,7 +2,7 @@
 
 [![npm](https://img.shields.io/npm/v/@adflz/sure-mcp)](https://www.npmjs.com/package/@adflz/sure-mcp) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) [![Node >=22](https://img.shields.io/badge/node-%3E%3D22-brightgreen)](https://nodejs.org)
 
-A Model Context Protocol (MCP) server for the [Sure](https://github.com/we-promise/sure) finance API. Exposes 16 typed tools for AI agents to read accounts, categories, and merchants; and full CRUD for transactions and tags. Designed for transaction-enrichment automation: let an agent look up merchant details on the web, assign categories, manage tags, and update transactions autonomously.
+A Model Context Protocol (MCP) server for the [Sure](https://github.com/we-promise/sure) finance API. Exposes 21 typed tools for AI agents to read accounts, categories, and merchants; and full CRUD for transactions and tags. Designed for transaction-enrichment automation: let an agent look up merchant details on the web, assign categories, manage tags, and update transactions autonomously.
 
 ---
 
@@ -75,7 +75,7 @@ Add the server to your MCP configuration:
 
 ## Tools
 
-The server exposes 16 typed tools across 5 resource types. All tools use the MCP request/response format.
+The server exposes 21 typed tools across 7 resource types. All tools use the MCP request/response format.
 
 | Tool | Resource | Operation | Annotations |
 |------|----------|-----------|-------------|
@@ -95,6 +95,11 @@ The server exposes 16 typed tools across 5 resource types. All tools use the MCP
 | `get_merchant` | Merchants | Get by ID | read-only |
 | `list_accounts` | Accounts | List all | read-only |
 | `get_account` | Accounts | Get by ID | read-only |
+| `list_budgets` | Budgets | List with pagination | read-only |
+| `get_budget` | Budgets | Get by ID (full metrics) | read-only |
+| `get_current_budget` | Budgets | Get active budget | read-only |
+| `list_budget_categories` | Budget Categories | List with filters | read-only |
+| `get_budget_category` | Budget Categories | Get by ID (full metrics) | read-only |
 
 ---
 

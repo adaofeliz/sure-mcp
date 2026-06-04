@@ -5,6 +5,7 @@ import { tagTools } from './tags/index.js';
 import { categoryTools } from './categories/index.js';
 import { merchantTools } from './merchants/index.js';
 import { accountTools } from './accounts/index.js';
+import { budgetTools } from './budgets/index.js';
 import type { ToolDefinition } from './shared.js';
 
 export const allTools: ToolDefinition[] = [
@@ -13,9 +14,10 @@ export const allTools: ToolDefinition[] = [
   ...categoryTools,
   ...merchantTools,
   ...accountTools,
+  ...budgetTools,
 ];
 
-const EXPECTED_TOOL_COUNT = 16;
+const EXPECTED_TOOL_COUNT = 21;
 
 export function registerAllTools(server: McpServer, client: SureClient): void {
   if (allTools.length !== EXPECTED_TOOL_COUNT) {
